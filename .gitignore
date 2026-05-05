@@ -1,0 +1,55 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments and local env files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Local IDE / agent state
+.vscode/
+.idea/
+.codex/
+
+# Generated crawler outputs
+data/downloads/*
+!data/downloads/.gitkeep
+data/metadata/*
+!data/metadata/.gitkeep
+data/logs/*
+!data/logs/.gitkeep
+data/batches/*
+!data/batches/.gitkeep
+
+# Keep operational input data tracked
+!data/source_registry.json
+!data/tickers.txt
+!data/tickers_master.csv
+
+# Local temp / smoke / batch scratch files
+temp_*
+*_tmp*
+*_temp*
+phase*_smoke_*.txt
+pilot_*_tmp*.txt
+
+# Generated audit/status/backlog notes
+MODULE_AUDIT.md
+BANK_IR_BACKLOG.md
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
